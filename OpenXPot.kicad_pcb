@@ -7,6 +7,15 @@
 		(legacy_teardrops no)
 	)
 	(paper "A4")
+	(title_block
+		(title "OpenXPot")
+		(date "2026-08-17")
+		(rev "1.0")
+		(company "Matheus Campos Quintão")
+		(comment 1 "Um potenciostato opensource acessível")
+		(comment 2 "Envio Fabricação JLCPCB: W2026081712114438")
+		(comment 3 "mcquintao.qui@gmail.com")
+	)
 	(layers
 		(0 "F.Cu" signal)
 		(2 "B.Cu" signal)
