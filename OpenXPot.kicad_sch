@@ -3067,7 +3067,7 @@
 		)
 		(uuid "37a7bc72-ca20-4fae-a07d-d584951b2ba6")
 	)
-	(text "CONEXÇÕES"
+	(text "CONEXÕES"
 		(exclude_from_sim no)
 		(at 254.508 19.812 0)
 		(effects
